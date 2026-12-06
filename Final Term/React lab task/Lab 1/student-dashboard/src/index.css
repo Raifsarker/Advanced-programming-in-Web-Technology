@@ -1,0 +1,42 @@
+:root {
+  --clr-brand: #0f766e;
+  --clr-brand-dark: #115e59;
+  --clr-page: #f1f5f9;
+  --clr-panel: #ffffff;
+  --clr-ink: #0f172a;
+  --clr-soft: #64748b;
+  --clr-line: #e2e8f0;
+
+  --fs-small: 0.8rem;
+  --fs-normal: 1rem;
+  --fs-medium: 1.3rem;
+  --fs-big: 2.1rem;
+
+  --gap-1: 4px;
+  --gap-2: 8px;
+  --gap-3: 16px;
+  --gap-4: 24px;
+  --gap-5: 40px;
+
+  --corner: 14px;
+  --lift: 0 6px 16px rgba(15, 23, 42, 0.1);
+
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: var(--clr-ink);
+  background: var(--clr-page);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--clr-page);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

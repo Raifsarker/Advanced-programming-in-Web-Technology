@@ -1,0 +1,148 @@
+
+.dashTop {
+  background: linear-gradient(120deg, var(--clr-brand), var(--clr-brand-dark));
+  color: #fff;
+  padding: var(--gap-4) var(--gap-5);
+}
+
+.dashTitle {
+  margin: 0;
+  font-size: var(--fs-big);
+}
+
+.dashTagline {
+  margin: var(--gap-1) 0 var(--gap-3);
+  font-size: var(--fs-normal);
+  opacity: 0.85;
+}
+
+.dashLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-2);
+}
+
+.dashLinks a {
+  color: #fff;
+  text-decoration: none;
+  font-size: var(--fs-small);
+  padding: var(--gap-1) var(--gap-3);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.dashLinks a:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+
+.homeWrap {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--gap-4);
+}
+
+.summaryBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-3);
+  margin-bottom: var(--gap-4);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--gap-4);
+}
+
+.stuBox {
+  background: var(--clr-panel);
+  border: 1px solid var(--clr-line);
+  border-radius: var(--corner);
+  box-shadow: var(--lift);
+  padding: var(--gap-4);
+  text-align: center;
+}
+
+.stuPhoto {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--clr-brand);
+}
+
+.stuName {
+  margin: var(--gap-2) 0 0;
+  font-size: var(--fs-medium);
+}
+
+.stuId {
+  margin: var(--gap-1) 0;
+  font-size: var(--fs-small);
+  color: var(--clr-soft);
+}
+
+.stuMajor {
+  margin: var(--gap-1) 0;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--clr-brand);
+}
+
+.stuStats {
+  display: flex;
+  justify-content: center;
+  gap: var(--gap-2);
+  margin: var(--gap-3) 0;
+}
+
+.stuCourses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap-2);
+}
+
+
+.coursePill {
+  color: #fff;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  padding: var(--gap-1) var(--gap-2);
+  border-radius: 999px;
+}
+
+
+.badgeBox {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 95px;
+  padding: var(--gap-2) var(--gap-3);
+  background: var(--clr-page);
+  border: 1px solid var(--clr-line);
+  border-radius: var(--corner);
+}
+
+.badgeName {
+  font-size: var(--fs-small);
+  color: var(--clr-soft);
+}
+
+.badgeNumber {
+  font-size: var(--fs-medium);
+  font-weight: 700;
+  color: var(--clr-brand);
+}
+
+
+.pageBottom {
+  text-align: center;
+  padding: var(--gap-3);
+  font-size: var(--fs-small);
+  color: var(--clr-soft);
+  border-top: 1px solid var(--clr-line);
+}

@@ -1,0 +1,412 @@
+
+.dashTop {
+  background: linear-gradient(120deg, var(--clr-brand), var(--clr-brand-dark));
+  color: #fff;
+  padding: var(--gap-4) var(--gap-5);
+}
+
+.dashTitle {
+  margin: 0;
+  font-size: var(--fs-big);
+}
+
+.dashTagline {
+  margin: var(--gap-1) 0 var(--gap-3);
+  font-size: var(--fs-normal);
+  opacity: 0.85;
+}
+
+.dashLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-2);
+}
+
+.dashLinks a {
+  color: #fff;
+  text-decoration: none;
+  font-size: var(--fs-small);
+  padding: var(--gap-1) var(--gap-3);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.dashLinks a:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+
+.homeWrap {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--gap-4);
+}
+
+.summaryBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-3);
+  margin-bottom: var(--gap-4);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--gap-4);
+}
+
+.stuBox {
+  background: var(--clr-panel);
+  border: 1px solid var(--clr-line);
+  border-radius: var(--corner);
+  box-shadow: var(--lift);
+  padding: var(--gap-4);
+  text-align: center;
+}
+
+.stuPhoto {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--clr-brand);
+}
+
+.stuName {
+  margin: var(--gap-2) 0 0;
+  font-size: var(--fs-medium);
+}
+
+.stuId {
+  margin: var(--gap-1) 0;
+  font-size: var(--fs-small);
+  color: var(--clr-soft);
+}
+
+.stuMajor {
+  margin: var(--gap-1) 0;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--clr-brand);
+}
+
+.stuStats {
+  display: flex;
+  justify-content: center;
+  gap: var(--gap-2);
+  margin: var(--gap-3) 0;
+}
+
+.stuCourses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap-2);
+}
+
+
+.coursePill {
+  color: #fff;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  padding: var(--gap-1) var(--gap-2);
+  border-radius: 999px;
+}
+
+
+.badgeBox {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 95px;
+  padding: var(--gap-2) var(--gap-3);
+  background: var(--clr-page);
+  border: 1px solid var(--clr-line);
+  border-radius: var(--corner);
+}
+
+.badgeName {
+  font-size: var(--fs-small);
+  color: var(--clr-soft);
+}
+
+.badgeNumber {
+  font-size: var(--fs-medium);
+  font-weight: 700;
+  color: var(--clr-brand);
+}
+
+
+.pageBottom {
+  text-align: center;
+  padding: var(--gap-3);
+  font-size: var(--fs-small);
+  color: var(--clr-soft);
+  border-top: 1px solid var(--clr-line);
+}
+
+
+.dashTopRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--gap-2);
+}
+
+.favCounter {
+  background: rgba(255, 255, 255, 0.2);
+  padding: var(--gap-1) var(--gap-3);
+  border-radius: 999px;
+  font-size: var(--fs-small);
+  font-weight: 600;
+}
+
+
+.toolBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-3);
+  margin-bottom: var(--gap-4);
+}
+
+.searchBox {
+  flex: 1;
+  min-width: 220px;
+  padding: var(--gap-2) var(--gap-3);
+  font-size: var(--fs-normal);
+  border: 1px solid var(--clr-line);
+  border-radius: var(--corner);
+  background: var(--clr-panel);
+  color: var(--clr-ink);
+}
+
+.searchBox:focus {
+  outline: 2px solid var(--clr-brand);
+}
+
+.sortRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-2);
+}
+
+.sortBtn {
+  padding: var(--gap-2) var(--gap-3);
+  font-size: var(--fs-small);
+  border: 1px solid var(--clr-line);
+  border-radius: 999px;
+  background: var(--clr-panel);
+  color: var(--clr-ink);
+  cursor: pointer;
+}
+
+.sortBtn:hover {
+  border-color: var(--clr-brand);
+}
+
+.sortBtnOn {
+  background: var(--clr-brand);
+  border-color: var(--clr-brand);
+  color: #fff;
+}
+
+.emptyNote {
+  text-align: center;
+  color: var(--clr-soft);
+  padding: var(--gap-5);
+}
+
+
+.stuBox {
+  position: relative;
+}
+
+.favBtn {
+  position: absolute;
+  top: var(--gap-3);
+  right: var(--gap-3);
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--clr-soft);
+  cursor: pointer;
+}
+
+.favBtn:hover {
+  color: #e11d48;
+}
+
+.favBtnOn {
+  color: #e11d48;
+}
+
+
+.spinWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-3);
+  padding: var(--gap-5);
+}
+
+.spinRing {
+  width: 48px;
+  height: 48px;
+  border: 5px solid var(--clr-line);
+  border-top-color: var(--clr-brand);
+  border-radius: 50%;
+  animation: spinAround 0.9s linear infinite;
+}
+
+.spinText {
+  margin: 0;
+  color: var(--clr-soft);
+}
+
+@keyframes spinAround {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* ----- header tools: favorites and theme button ----- */
+.dashTools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--gap-2);
+}
+
+.themeBtn {
+  border: none;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  padding: var(--gap-1) var(--gap-3);
+  border-radius: 999px;
+}
+
+.themeBtn:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* ----- add student form ----- */
+.formBox {
+  background: var(--clr-panel);
+  border: 1px solid var(--clr-line);
+  border-radius: var(--corner);
+  box-shadow: var(--lift);
+  padding: var(--gap-4);
+  margin-bottom: var(--gap-4);
+}
+
+.formTitle {
+  margin: 0 0 var(--gap-3);
+  font-size: var(--fs-medium);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--gap-3);
+  align-items: start;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-1);
+}
+
+.formWide {
+  grid-column: 1 / -1;
+}
+
+.formLabel {
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--clr-soft);
+}
+
+.formInput {
+  padding: var(--gap-2) var(--gap-3);
+  font-size: var(--fs-normal);
+  border: 1px solid var(--clr-line);
+  border-radius: var(--corner);
+  background: var(--clr-page);
+  color: var(--clr-ink);
+}
+
+.formInput:focus {
+  outline: 2px solid var(--clr-brand);
+}
+
+.formInputBad {
+  border-color: #dc2626;
+}
+
+.formError {
+  font-size: var(--fs-small);
+  color: #dc2626;
+}
+
+.formBtn {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: var(--gap-2) var(--gap-4);
+  font-size: var(--fs-normal);
+  font-weight: 600;
+  color: #fff;
+  background: var(--clr-brand);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.formBtn:hover {
+  background: var(--clr-brand-dark);
+}
+
+.noticeBox {
+  margin-bottom: var(--gap-3);
+  padding: var(--gap-2) var(--gap-3);
+  border-radius: var(--corner);
+  background: #dcfce7;
+  color: #166534;
+  font-weight: 600;
+}
+
+/* ----- remove button ----- */
+.removeBtn {
+  margin-top: var(--gap-3);
+  padding: var(--gap-1) var(--gap-3);
+  font-size: var(--fs-small);
+  color: #dc2626;
+  background: transparent;
+  border: 1px solid #dc2626;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.removeBtn:hover {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* ----- dark mode touch-ups ----- */
+[data-theme="dark"] .stuMajor,
+[data-theme="dark"] .badgeNumber {
+  color: #2dd4bf;
+}
+
+[data-theme="dark"] .noticeBox {
+  background: #14532d;
+  color: #bbf7d0;
+}
